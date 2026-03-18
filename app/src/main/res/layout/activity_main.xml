@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <!-- RecyclerView para la lista de productos -->
+    <!--RecyclerView para la lista de productos-->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerView"
         android:layout_width="0dp"
@@ -15,7 +15,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
 
-    <!-- TextView para mostrar el precio total -->
+    <!--TextView para mostrar el precio total-->
     <TextView
         android:id="@+id/txtTotal"
         android:layout_width="0dp"
@@ -28,7 +28,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
 
-    <!-- Botón para abrir la SummaryActivity -->
+    <!--Botón para abrir la SummaryActivity-->
     <Button
         android:id="@+id/btnSummary"
         android:layout_width="0dp"

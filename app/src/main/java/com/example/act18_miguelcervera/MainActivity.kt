@@ -12,11 +12,11 @@ class MainActivity : AppCompatActivity() {
 
     private lateinit var txtTotal: TextView
 
-    // Datos separados
+    //Datos items
     private val names = mutableListOf("Poma", "Pa", "Llet")
     private val prices = mutableListOf(1.5, 0.8, 1.2)
 
-    // 🔹 Opción A: iconos por defecto de Android
+    
     private val images = mutableListOf(
         android.R.drawable.ic_menu_gallery,
         android.R.drawable.ic_menu_gallery,
@@ -43,7 +43,7 @@ class MainActivity : AppCompatActivity() {
 
         recyclerView.adapter = adapter
 
-        // ✅ Intent para abrir SummaryActivity con los datos
+        
         btnSummary.setOnClickListener {
             val intent = Intent(this, SummaryActivity::class.java)
             intent.putStringArrayListExtra("names", ArrayList(names))

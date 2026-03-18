@@ -21,7 +21,7 @@ class SummaryActivity : AppCompatActivity() {
         val names = intent.getStringArrayListExtra("names") ?: arrayListOf()
         val quantities = intent.getIntArrayExtra("quantities") ?: intArrayOf()
 
-        // Mostrar todos los productos
+        //Mostrar los productos
         val recyclerView = findViewById<RecyclerView>(R.id.recyclerSummary)
         recyclerView.layoutManager = LinearLayoutManager(this)
         recyclerView.adapter = SummaryAdapterSimple(names, quantities.toList())

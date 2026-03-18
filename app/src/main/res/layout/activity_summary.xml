@@ -6,9 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <!-- RecyclerView para mostrar el resumen de productos -->
-
-    <!-- Botón para confirmar compra -->
+    <!--RecyclerView para mostrar el resumen de productos-->
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerSummary"
